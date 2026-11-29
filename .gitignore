@@ -1,5 +1,6 @@
-# ignore link to obsidian notes
-#content/*
+# ignore obsidian notes
+content/*
+!content/.gitkeep
 
 # ignore public hugo build directory
 public
